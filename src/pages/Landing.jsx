@@ -1,5 +1,5 @@
 import HeroSection from "../components/landing/HeroSection.jsx";
-import {Fence} from "lucide-react";
+
 import FeaturesSection from "../components/landing/FeaturesSection.jsx";
 import PricingSection from "../components/landing/PricingSection.jsx";
 import TestimonialsSection from "../components/landing/TestimonialsSection.jsx";
@@ -22,7 +22,9 @@ const Landing = () => {
     }, [isSignedIn, navigate]);
 
     return (
-        <div className="landing-page bg-gradient-to-b from-gray-50 to-gray-100">
+        <div className="landing-page bg-linear-to-b from-gray-50 to-gray-100">
+    
+
             {/* Hero Section*/}
             <HeroSection openSignIn={openSignIn} openSignUp={openSignUp}/>
 

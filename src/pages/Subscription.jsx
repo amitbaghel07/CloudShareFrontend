@@ -24,7 +24,7 @@ const Subscription = () => {
             id: "premium",
             name: "Premium",
             credits: 500,
-            price: 500,
+            price: 50,
             features: [
                 "Upload up to 500 files",
                 "Access to all basic features",
@@ -36,7 +36,7 @@ const Subscription = () => {
             id: "ultimate",
             name: "Ultimate",
             credits: 5000,
-            price: 2500,
+            price: 250,
             features: [
                 "Upload up to 5000 files",
                 "Access to all premium features",

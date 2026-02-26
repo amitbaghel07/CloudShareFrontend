@@ -16,7 +16,7 @@ const PricingSection = ({pricingPlans, openSignUp}) => {
                 <div className="mt-16 space-y-12 lg:space-y-0 lg:grid lg:grid-cols-3 lg:gap-8">
                     {pricingPlans.map((plan, index) => (
                         <div key={index} className={`flex flex-col rounded-lg shadow-lg overflow-hidden ${plan.highlighted ? 'border-2 border-purple-500 transform scale-105': 'border border-gray-200'}`}>
-                            <div className={`px-6 py-8 bg-white ${plan.highlighted ? 'bg-gradient-to-br from-purple-50 to-white': ''}`}>
+                            <div className={`px-6 py-8 bg-white ${plan.highlighted ? 'bg-linear-to-br from-purple-50 to-white': ''}`}>
                                 <div className="flex justify-between items-center">
                                     <h3 className="text-2xl font-medium text-gray-900">
                                         {plan.name}
@@ -40,7 +40,7 @@ const PricingSection = ({pricingPlans, openSignUp}) => {
                                 <ul className="space-y-4">
                                     {plan.features.map((feature, featureIndex) => (
                                         <li key={featureIndex} className="flex items-start">
-                                            <div className="flex-shrink-0">
+                                            <div className="shrink-0">
                                                 <Check className="h-5 w-5 text-purple-500"/>
                                             </div>
                                             <p className="ml-3 text-base text-gray-700">{feature}</p>
