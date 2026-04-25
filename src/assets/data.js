@@ -55,7 +55,7 @@ export const pricingPlans = [
     },
     {
         name: "Premium",
-        price: "500",
+        price: "50",
         description: "For individuals with larger needs",
         features: [
             "500 file uploads",
@@ -69,7 +69,7 @@ export const pricingPlans = [
     },
     {
         name: "Ultimate",
-        price: "2500",
+        price: "250",
         description: "For teams and businesses",
         features: [
             "5000 file uploads",
@@ -86,11 +86,11 @@ export const pricingPlans = [
 
 export const testimonials = [
     {
-        name: "Sarah Johnson",
+        name: "Apporva Pal",
         role: "Marketing Director",
         company: "CreativeMinds Inc.",
         image: "https://randomuser.me/api/portraits/women/32.jpg",
-        quote: "CloudShare has transformed how our team collaborates on creative assets. The secure sharing and intuitive interface have made file management a breeze.",
+        quote: "SecureSync has transformed how our team collaborates on creative assets. The secure sharing and intuitive interface have made file management a breeze.",
         rating: 5
     },
     {

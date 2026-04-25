@@ -31,7 +31,7 @@ const Navbar = ({activeMenu}) => {
                 <div className="flex items-center gap-2">
                     <Share2 className="text-blue-600" />
                     <span className="text-lg font-medium text-black truncate">
-                        Cloud Share
+                        SecureSync
                     </span>
                 </div>
             </div>
